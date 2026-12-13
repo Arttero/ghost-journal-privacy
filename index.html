@@ -3,183 +3,72 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Ghost Journal</title>
+  <title>Privacy Policy - Ghost Journal</title>
   <style>
-    :root {
-      color-scheme: dark light;
-      --bg: #0f1117;
-      --card: #181b24;
-      --border: #2a2f3d;
-      --text: #e6e9f0;
-      --muted: #9aa3b5;
-      --accent: #8b5cf6;
-    }
-    @media (prefers-color-scheme: light) {
-      :root {
-        --bg: #f6f7fb;
-        --card: #ffffff;
-        --border: #e2e6ef;
-        --text: #161922;
-        --muted: #5a6478;
-        --accent: #6d28d9;
-      }
-    }
-    * { box-sizing: border-box; }
     body {
-      margin: 0;
-      padding: 32px 16px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    main {
-      max-width: 780px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 32px 28px;
+      max-width: 680px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #222;
+      background: #fff;
     }
     h1 {
-      margin-top: 0;
-      font-size: 1.75rem;
-      line-height: 1.25;
+      font-size: 1.6rem;
+      margin-bottom: 4px;
     }
     h2 {
+      font-size: 1.1rem;
       margin-top: 28px;
-      font-size: 1.15rem;
-      color: var(--accent);
+      margin-bottom: 8px;
     }
-    p, li { color: var(--text); }
+    p {
+      margin: 0 0 12px;
+    }
     .meta {
-      color: var(--muted);
-      font-size: 0.92rem;
-      margin-bottom: 24px;
+      color: #666;
+      font-size: 0.9rem;
+      margin-bottom: 28px;
     }
-    hr {
-      border: 0;
-      border-top: 1px solid var(--border);
-      margin: 36px 0;
-    }
-    a { color: var(--accent); }
-    code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.9em;
-      padding: 2px 6px;
-      border-radius: 6px;
-      background: rgba(139, 92, 246, 0.14);
+    a {
+      color: #222;
+      text-decoration: none;
     }
   </style>
 </head>
 <body>
-  <main>
-    <section lang="en">
-      <h1>Privacy Policy — Ghost Journal</h1>
-      <p class="meta">
-        Package: <code>com.ghostjournal.companion</code><br>
-        Effective date: December 13, 2026<br>
-        Contact: <a href="mailto:artt3ro@gmail.com">artt3ro@gmail.com</a>
-      </p>
+  <h1>Privacy Policy for Ghost Journal</h1>
+  <p class="meta">Package: com.ghostjournal.companion &middot; Last updated: December 13, 2026</p>
 
-      <h2>1. Overview</h2>
-      <p>
-        <strong>Ghost Journal</strong> operates 100% offline. The application does not collect, store on external servers,
-        sell, or share any personal or sensitive user data.
-      </p>
+  <p>
+    Ghost Journal is an offline companion app for Android. It does not collect, store on external servers, sell, or share any personal or device data.
+  </p>
 
-      <h2>2. Data Collection and Storage</h2>
-      <ul>
-        <li>No account or sign-in is required.</li>
-        <li>The app contains no advertisements, analytics, crash-reporting, or third-party tracking SDKs.</li>
-        <li>
-          The only data saved by the app are local user preferences on your device (theme style, accent color,
-          language, font size, sound/vibration settings, difficulty preset, and tutorial status) stored via Android
-          <code>SharedPreferences</code>. Cloud backup is disabled (<code>allowBackup="false"</code>), and this data
-          never leaves your device.
-        </li>
-      </ul>
+  <h2>Data storage</h2>
+  <p>
+    The app does not require an account and includes no ads, analytics, or third-party tracking. Your settings (such as theme, accent color, language, font size, difficulty, and audio options) are saved locally on your device using Android SharedPreferences and never leave your device. Cloud backup is disabled.
+  </p>
 
-      <h2>3. Permissions and Device Features</h2>
-      <ul>
-        <li><code>VIBRATE</code> — used solely for optional timer vibration alerts.</li>
-        <li>Android Text-to-Speech (TTS) — used locally on the device for optional voice countdowns.</li>
-        <li>The app does not request the <code>INTERNET</code> permission.</li>
-      </ul>
+  <h2>Permissions</h2>
+  <p>
+    Ghost Journal uses the vibration permission for timer alerts and Android's built-in text-to-speech for optional voice countdowns. The app does not request internet access.
+  </p>
 
-      <h2>4. Children's Privacy</h2>
-      <p>
-        Ghost Journal is not directed to children under the age of 13 and does not knowingly collect any personal
-        information from anyone.
-      </p>
+  <h2>Children's privacy</h2>
+  <p>
+    Ghost Journal is not intended for children under 13 and does not collect personal information from any users.
+  </p>
 
-      <h2>5. Unofficial Fan Project Disclaimer</h2>
-      <p>
-        Ghost Journal is an unofficial fan-made companion app and is not affiliated with, endorsed by, or connected
-        to Kinetic Games.
-      </p>
+  <h2>Disclaimer</h2>
+  <p>
+    Ghost Journal is an unofficial fan-made app and is not affiliated with or endorsed by Kinetic Games.
+  </p>
 
-      <h2>6. Changes and Contact</h2>
-      <p>
-        If this policy is updated, the revised version will be published on this page with an updated effective date.
-        For any questions, contact <a href="mailto:artt3ro@gmail.com">artt3ro@gmail.com</a>.
-      </p>
-    </section>
-
-    <hr>
-
-    <section lang="pl">
-      <h1>Polityka prywatności — Ghost Journal</h1>
-      <p class="meta">
-        Pakiet: <code>com.ghostjournal.companion</code><br>
-        Data wejścia w życie: 13 grudnia 2026 r.<br>
-        Kontakt: <a href="mailto:artt3ro@gmail.com">artt3ro@gmail.com</a>
-      </p>
-
-      <h2>1. Informacje ogólne</h2>
-      <p>
-        Aplikacja <strong>Ghost Journal</strong> działa w 100% offline. Nie zbiera, nie przechowuje na zewnętrznych
-        serwerach, nie sprzedaje ani nie udostępnia żadnych danych osobowych ani wrażliwych danych użytkownika.
-      </p>
-
-      <h2>2. Zbieranie i przechowywanie danych</h2>
-      <ul>
-        <li>Aplikacja nie wymaga zakładania konta ani logowania.</li>
-        <li>Aplikacja nie zawiera reklam, narzędzi analitycznych ani zewnętrznych SDK śledzących.</li>
-        <li>
-          Jedynymi zapisywanymi danymi są lokalne ustawienia użytkownika na urządzeniu (motyw, kolor akcentu, język,
-          rozmiar czcionki, ustawienia dźwięku i wibracji, poziom trudności oraz status samouczka) przechowywane przez
-          mechanizm Android <code>SharedPreferences</code>. Kopia zapasowa w chmurze jest wyłączona
-          (<code>allowBackup="false"</code>), a dane te nigdy nie opuszczają urządzenia.
-        </li>
-      </ul>
-
-      <h2>3. Uprawnienia i funkcje urządzenia</h2>
-      <ul>
-        <li><code>VIBRATE</code> — używane wyłącznie do opcjonalnych powiadomień wibracyjnych stoperów.</li>
-        <li>Systemowy syntezator mowy Android (Text-to-Speech) — używany lokalnie na urządzeniu do opcjonalnego odliczania głosowego.</li>
-        <li>Aplikacja nie posiada uprawnienia <code>INTERNET</code>.</li>
-      </ul>
-
-      <h2>4. Prywatność dzieci</h2>
-      <p>
-        Aplikacja Ghost Journal nie jest skierowana do dzieci poniżej 13. roku życia i nie zbiera żadnych danych
-        osobowych od użytkowników.
-      </p>
-
-      <h2>5. Niezależny projekt fanowski</h2>
-      <p>
-        Ghost Journal to nieoficjalna aplikacja stworzona przez fanów. Nie jest powiązana, sponsorowana ani
-        wspierana przez Kinetic Games.
-      </p>
-
-      <h2>6. Zmiany i kontakt</h2>
-      <p>
-        W przypadku aktualizacji niniejszej polityki nowa wersja zostanie opublikowana na tej stronie wraz z nową datą
-        wejścia w życie. W razie pytań skontaktuj się pod adresem
-        <a href="mailto:artt3ro@gmail.com">artt3ro@gmail.com</a>.
-      </p>
-    </section>
-  </main>
+  <h2>Contact</h2>
+  <p>
+    If this policy changes, the updated version will be posted on this page. For questions, email <a href="mailto:artt3ro@gmail.com">artt3ro@gmail.com</a>.
+  </p>
 </body>
 </html>
